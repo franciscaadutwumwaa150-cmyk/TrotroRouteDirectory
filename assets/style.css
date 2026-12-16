@@ -1,0 +1,93 @@
+/* One shared stylesheet. Mobile first: the media query is at the bottom. */
+:root {
+    --yellow: #f6b800;
+    --dark: #1f2933;
+    --page: #f5f6f8;
+    --white: #ffffff;
+    --border: #d5d9df;
+    --green: #146c43;
+    --red: #b42318;
+    --space: 1rem;
+    --radius: 8px;
+}
+
+[hidden] { display: none !important; }
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: system-ui, Arial, sans-serif;
+    line-height: 1.5;
+    color: var(--dark);
+    background: var(--page);
+}
+
+a { color: var(--dark); }
+
+/* Header and navigation */
+header {
+    padding: var(--space);
+    background: var(--yellow);
+    border-bottom: 6px solid var(--dark);
+}
+header h1 { margin: 0 0 0.5rem; font-size: 1.4rem; }
+nav { display: flex; flex-wrap: wrap; gap: var(--space); align-items: center; }
+nav form { margin: 0; }
+
+main { max-width: 60rem; margin: 0 auto; padding: var(--space); }
+footer { padding: var(--space); text-align: center; font-size: 0.875rem; }
+
+/* Forms */
+label { display: block; margin-top: var(--space); font-weight: 600; }
+input {
+    width: 100%;
+    padding: 0.6rem;
+    font: inherit;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+button {
+    margin-top: 0.5rem;
+    padding: 0.5rem 1rem;
+    font: inherit;
+    color: var(--white);
+    background: var(--dark);
+    border: 0;
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+form[action="form.php"] { margin-top: 0.5rem; }
+.stop-row { display: grid; gap: 0.5rem; margin-bottom: 0.5rem; }
+
+/* Route cards on the list page */
+.route-card {
+    margin-top: var(--space);
+    padding: var(--space);
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+.route-card h2 { margin: 0; font-size: 1.2rem; }
+.route-card ul { padding-left: 1.2rem; }
+.stop.match { background: var(--yellow); font-weight: 700; }
+
+/* Detail page table */
+table { width: 100%; border-collapse: collapse; background: var(--white); }
+th, td { padding: 0.6rem; text-align: left; border: 1px solid var(--border); }
+th { background: var(--dark); color: var(--white); }
+
+/* Error messages */
+.error {
+    padding: 0.75rem var(--space);
+    list-style-position: inside;
+    background: var(--white);
+    border-left: 6px solid var(--red);
+    border-radius: var(--radius);
+}
+
+/* Larger screens */
+@media (min-width: 40rem) {
+    header { display: flex; justify-content: space-between; align-items: center; }
+    header h1 { margin: 0; }
+    .stop-row { grid-template-columns: 1fr 10rem; }
+}
