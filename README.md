@@ -14,7 +14,7 @@ Passengers look up trotro routes, stops and fares. The admin adds, edits and del
 | 3250170056   | OPOKU NANA AFRIYIE   |
 
 Group leader: (FRANCISCA ADUTWUMWAA)
-Git repository: ()
+Git repository: (https://github.com/franciscaadutwumwaa150-cmyk/TrotroRouteDirectory)
 
 ## How to install and run (XAMPP)
 
