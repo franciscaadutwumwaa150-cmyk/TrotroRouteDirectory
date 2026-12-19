@@ -43,12 +43,12 @@ If your MySQL root user has a password, set it in `includes/database.php`.
 
 ## Contributions
 
-| Member               | What they built                    |
-| -------------------- | ---------------------------------- |
-| FRANCISCA ADUTWUMWAA | (e.g. database.sql and ER diagram, |
-|                      | login.php, logout.php, CSRF)       |
-| BUKARI YAKUBU        | (e.g. index.php and route.php)     |
-| SAH ABEL KWAME       | (e.g. form.php)                    |
-| VICTORIA ASAMOAH     | (e.g. app.js)                      |
-| DERRICK OPOKU        | (e.g. style.css)                   |
-| OPOKU NANA AFRIYIE   | (e.g. README and screenshots)      |
+| Member               | What they built             |
+| -------------------- | --------------------------- |
+| FRANCISCA ADUTWUMWAA | form.php, login.php, CSRF   |
+|                      | logout.php                  |
+| BUKARI YAKUBU        | index.php and app.js        |
+| SAH ABEL KWAME       | database.sql and ER diagram |
+| VICTORIA ASAMOAH     | route.php                   |
+| DERRICK OPOKU        | style.css                   |
+| OPOKU NANA AFRIYIE   | README and screenshots      |
